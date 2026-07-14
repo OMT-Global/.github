@@ -8,10 +8,9 @@ The repositories here turn repeatable workflows into inspectable software. The b
 
 ## Operating System For The Org
 
-- [bootstrap](https://github.com/OMT-Global/bootstrap) - Manifest-first control plane for repository scaffolding, GitHub governance, and portable agent profiles.
+- [bootstrap](https://github.com/OMT-Global/bootstrap) - Manifest-first control plane for repository scaffolding, GitHub governance, portable agent profiles, and reusable signed AI attestation workflows.
 - [flow](https://github.com/OMT-Global/flow) - Org-level protocol for issues, PRs, worker lanes, review gates, and merge readiness.
 - [github-runner-fleet](https://github.com/OMT-Global/github-runner-fleet) - Self-hosted GitHub runner fleet for shell-safe Synology pools, Docker-capable hosts, and ephemeral macOS runners.
-- [gh-attest](https://github.com/OMT-Global/gh-attest) - Reusable GitHub Actions workflow for signed AI commit attestations.
 
 ## Product And Tooling Repositories
 
