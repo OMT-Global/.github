@@ -1,0 +1,30 @@
+name: Feature request
+description: Propose a focused improvement aligned with this repository.
+title: "feature: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What concrete problem or unmet need should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed outcome
+      description: Describe the desired behavior without over-prescribing implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What existing workflow, workaround, or alternative design did you evaluate?
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and impact
+      description: Identify affected users, compatibility concerns, dependencies, and maintenance cost.

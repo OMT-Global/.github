@@ -1,29 +1,27 @@
 # OMT Global
 
-OMT Global is a small, operator-led software portfolio focused on practical systems: self-hosted infrastructure, DevOps tooling, systems programming, macOS utilities, public web surfaces, and agent-assisted operations.
+OMT Global builds practical open-source systems for people who prefer infrastructure and automation they can inspect, operate, and own.
 
-The repositories here turn repeatable workflows into inspectable software. The bias is toward durable automation, clear operational boundaries, and tools that can be maintained by both humans and agents.
+Our work centers on agent-assisted engineering, self-hosted developer infrastructure, systems programming, and focused macOS tools. The portfolio is operator-led: repositories favor explicit boundaries, reproducible validation, and documentation that serves both human and automated contributors.
 
-[Visit the OMT Global landing page](https://omt-assist.org/omt-global).
+## Start Here
 
-## Operating System For The Org
+- [axiomlang](https://github.com/OMT-Global/axiomlang) — A typed intent and semantic construction system with a Rust-hosted bootstrap compiler.
+- [bootstrap](https://github.com/OMT-Global/bootstrap) — A manifest-first control plane for repository scaffolding, GitHub governance, portable agent profiles, and reusable signed AI attestation workflows.
+- [github-runner-fleet](https://github.com/OMT-Global/github-runner-fleet) — A self-hosted GitHub Actions runner fleet for Synology pools, Docker-capable hosts, and ephemeral macOS workers.
+- [Flapline](https://github.com/OMT-Global/Flapline) — A native macOS split-flap screensaver built in Swift.
 
-- [bootstrap](https://github.com/OMT-Global/bootstrap) - Manifest-first control plane for repository scaffolding, GitHub governance, portable agent profiles, and reusable signed AI attestation workflows.
-- [flow](https://github.com/OMT-Global/flow) - Org-level protocol for issues, PRs, worker lanes, review gates, and merge readiness.
-- [github-runner-fleet](https://github.com/OMT-Global/github-runner-fleet) - Self-hosted GitHub runner fleet for shell-safe Synology pools, Docker-capable hosts, and ephemeral macOS runners.
+## More Public Work
 
-## Product And Tooling Repositories
+- [flow](https://github.com/OMT-Global/flow) defines the issue, pull-request, worker-lane, and merge-gate protocol used across the organization.
+- [apw-cli](https://github.com/OMT-Global/apw-cli) mediates local credential access through a Rust CLI and macOS app broker.
+- [icloud-cli](https://github.com/OMT-Global/icloud-cli) provides read-only command-line access to local iCloud-backed Apple state.
+- [mailplus-intelligence](https://github.com/OMT-Global/mailplus-intelligence) adds metadata and semantic intelligence to MailPlus without duplicating raw mail.
+- [machete](https://github.com/OMT-Global/machete) handles repeatable macOS setup and maintenance.
+- [home-tv-channel-list](https://github.com/OMT-Global/home-tv-channel-list) generates print-ready accordion-fold TV channel guides from CSV data.
 
-- [axiom](https://github.com/OMT-Global/axiom) - Agent-native typed intent and semantic construction system with a Rust-hosted bootstrap compiler.
-- [icloud-cli](https://github.com/OMT-Global/icloud-cli) - Read-only macOS CLI for local iCloud-backed Apple state, starting with Safari and iCloud Drive inventory.
-- [apw-cli](https://github.com/OMT-Global/apw-cli) - Rust-first macOS CLI and local app broker for mediated credential access.
-- [machete](https://github.com/OMT-Global/machete) - Go-based macOS setup, snapshot, sync, and maintenance utility.
-- [mailplus-intelligence](https://github.com/OMT-Global/mailplus-intelligence) - Metadata and semantic intelligence layer for MailPlus without duplicating raw mail.
-- [Screensaver](https://github.com/OMT-Global/Screensaver) - Swift macOS split-flap screensaver.
-- [home-tv-channel-list](https://github.com/OMT-Global/home-tv-channel-list) - Print-ready accordion-fold TV channel guide generator.
+## How We Work
 
-## Public Sites
+Each repository documents its own maturity, setup, and validation commands. Organization-wide defaults cover [contributing](../CONTRIBUTING.md), [security reporting](../SECURITY.md), [support](../SUPPORT.md), and our [code of conduct](../CODE_OF_CONDUCT.md); repository-specific guidance takes precedence when present.
 
-- [jmcte.me](https://github.com/OMT-Global/jmcte.me) - Personal portfolio and agent-readable landing site.
-- [acmeos.org](https://github.com/OMT-Global/acmeos.org) - Public ACME OS landing site and agent-readable web surface.
-- [omt-assist.org](https://github.com/OMT-Global/omt-assist.org) - OMT Assist operations site and agent-readable web surface.
+OMT Global is maintained by a small operator-led team. Issues and pull requests are welcome when they are scoped, evidence-backed, and aligned with the repository's stated purpose.
