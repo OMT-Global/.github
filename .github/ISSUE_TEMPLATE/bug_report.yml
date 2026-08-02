@@ -1,0 +1,41 @@
+name: Bug report
+description: Report reproducible behavior that is incorrect or unsafe.
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the project. Do not include credentials, private data, or vulnerability details here; use the repository Security tab for those.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide the smallest reliable sequence of steps, inputs, or commands.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the project version or commit, operating system, runtime, and other relevant versions.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Add redacted logs, screenshots, stack traces, or links that help establish the cause.
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Explain who is affected, how often it occurs, and whether a workaround exists.
